@@ -14,7 +14,6 @@
       color: #333;
       line-height: 1.6;
     }
-
     header {
       background: #222;
       color: white;
@@ -74,7 +73,7 @@
   </header>
 
   <!-- Imagen principal -->
-  <img src="C:\Users\er455\OneDrive\Imágenes\Saved Pictures\lareina2-fondo.jpg" alt="Imagen del mezcal" class="imagen-principal">
+  <img src="lareina2-fondo.jpg" alt="Imagen del mezcal" class="imagen-principal">
   <title>LA REINA</title>
 
   <section class="contenido">
@@ -93,10 +92,9 @@ Actualmente cuenta con 5 empleados, divididos entre producción, ventas y admini
   <footer>
     © <span id="year"></span> La Reina — Todos los derechos reservados.
   </footer>
-
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
+    // Actualiza el año en el pie de página
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
-
 </body>
 </html>
